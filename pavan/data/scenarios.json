@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scenario_1_highline_full",
+    "title": "Scenario 1: High Line vs Street",
+    "description": "The same origin and destination in plan view, routed on the High Line deck and on the nearby street network. Surface constraints make the intended level explicit.",
+    "category": "Elevated Park",
+    "origin": {
+      "lat": 40.7398,
+      "lon": -74.0083
+    },
+    "destination": {
+      "lat": 40.7525324,
+      "lon": -74.0021264
+    },
+    "expected_difference": "Indigo follows mapped High Line paths; dashed red follows the street network at the same input coordinates. Heights are modeled estimates. This deliberately controlled baseline is not a claim about ORS behavior.",
+    "origin_surface": "high_line",
+    "destination_surface": "high_line",
+    "accessible": false,
+    "prefer_elevated": true,
+    "baseline_options": {
+      "origin_surface": "street",
+      "destination_surface": "street",
+      "avoid_elevated": true
+    }
+  },
+  {
+    "id": "scenario_2_highline_midentry",
+    "title": "Scenario 2: High Line Mid-Route Entry",
+    "description": "Pedestrian begins at street level on 10th Ave & W 20th St and navigates to the High Line at West 26th St.",
+    "category": "Vertical Ingress",
+    "origin": {
+      "lat": 40.7455,
+      "lon": -74.0055
+    },
+    "destination": {
+      "lat": 40.7495,
+      "lon": -74.0035
+    },
+    "expected_difference": "Surface-constrained routing should keep the origin on the nearby street network and identify the High Line at the destination. The graph requires a mapped access connection; ambiguous endpoints can be set explicitly.",
+    "origin_surface": "street",
+    "destination_surface": "high_line",
+    "accessible": false,
+    "prefer_elevated": true
+  },
+  {
+    "id": "scenario_3_brooklyn_bridge",
+    "title": "Scenario 3: Brooklyn Bridge Crossing",
+    "description": "Crossing the Brooklyn Bridge from Manhattan (City Hall Park) to Brooklyn (Cadman Plaza / DUMBO).",
+    "category": "Suspension Bridge",
+    "origin": {
+      "lat": 40.712508,
+      "lon": -74.004574
+    },
+    "destination": {
+      "lat": 40.6995,
+      "lon": -73.99
+    },
+    "expected_difference": "The origin is near the Brooklyn Bridge promenade and the Brooklyn endpoint is street-level near the cropped extract edge. The selected surfaces identify the intended network; compare the approximate deck profile with the planar baseline.",
+    "origin_surface": "brooklyn_bridge",
+    "destination_surface": "street",
+    "accessible": false,
+    "prefer_elevated": true
+  },
+  {
+    "id": "scenario_4_ground_avoidance",
+    "title": "Scenario 4: Ground Route Beneath Viaduct",
+    "description": "Walking straight along 10th Avenue from W 14th St to W 28th St beneath the High Line viaduct.",
+    "category": "Ground Continuity",
+    "origin": {
+      "lat": 40.742,
+      "lon": -74.0075
+    },
+    "destination": {
+      "lat": 40.751,
+      "lon": -74.003
+    },
+    "expected_difference": "Surface-constrained routing should prefer street nodes under the High Line because they are closer than the deck nodes. Compare the ground profile and cues with the planar baseline.",
+    "origin_surface": "street",
+    "destination_surface": "street",
+    "accessible": false,
+    "prefer_elevated": false
+  },
+  {
+    "id": "scenario_5_edge_case_accessibility",
+    "title": "Scenario 5: Accessible / Step-Free Route",
+    "description": "A step-free street route with accessible=True; the router avoids mapped stairs.",
+    "category": "Accessibility & Edge Cases",
+    "origin": {
+      "lat": 40.739635,
+      "lon": -74.0083615
+    },
+    "destination": {
+      "lat": 40.748,
+      "lon": -74.0045
+    },
+    "expected_difference": "The route uses nearby graph surfaces and avoids mapped stairs. Elevators and wheelchair-specific ramp tags are treated as step-free only when connected in the OSM graph.",
+    "origin_surface": "street",
+    "destination_surface": "street",
+    "accessible": true,
+    "prefer_elevated": true
+  }
+]

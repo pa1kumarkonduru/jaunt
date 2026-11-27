@@ -1,0 +1,12 @@
+services:
+  jaunt-navigation:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      ENABLE_LIVE_OSM_FETCH: "false"
+      ORS_API_KEY: "${ORS_API_KEY:-}"
+    init: true
+    restart: unless-stopped

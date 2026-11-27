@@ -1,0 +1,45 @@
+[project]
+name = "jaunt"
+version = "0.1.0"
+description = "Elevation-aware pedestrian routing and navigation cues using OpenStreetMap"
+readme = "README.md"
+authors = [
+    { name = "Sujeeth-Varma", email = "sujeethvarma27@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx>=0.28.1",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+jaunt = "jaunt:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
