@@ -1,0 +1,40 @@
+{
+  "generated_at_utc": "2026-11-24T09:18:08.842600+00:00",
+  "source": "OpenStreetMap via Overpass API",
+  "license": "ODbL 1.0; \u00a9 OpenStreetMap contributors",
+  "areas": {
+    "manhattan": {
+      "bbox_wgs84": [
+        -74.0105,
+        40.704,
+        -74.0015,
+        40.712
+      ],
+      "nodes": 1400,
+      "edges": 4254,
+      "sha256": "5a0c9aef3bdcfc5f9628e8b60909b6df3f6e9df44f5533e9c50330c17097796c"
+    },
+    "singapore-cbd": {
+      "bbox_wgs84": [
+        103.848,
+        1.28,
+        103.8575,
+        1.288
+      ],
+      "nodes": 496,
+      "edges": 1444,
+      "sha256": "810cfc2c9445dbc5ead76af6be729972e116cf48637e29139107e0f458754c5b"
+    },
+    "singapore-amk": {
+      "bbox_wgs84": [
+        103.868,
+        1.376,
+        103.873,
+        1.38
+      ],
+      "nodes": 81,
+      "edges": 234,
+      "sha256": "1ecf610da64e28be955270f55a4a7eb3f6fbea4580ee096a8fad475b994cb936"
+    }
+  }
+}

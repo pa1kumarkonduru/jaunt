@@ -1,0 +1,51 @@
+{
+  "kind": "user-annotated independent reference route",
+  "recording": "2026-11-25-1555 Untitled track.gpx",
+  "region": "singapore-amk",
+  "direction": "counterclockwise partial loop",
+  "source": "Route sketched and confirmed by the recorder on 25 Nov 2026 before matcher evaluation.",
+  "route_description": "Start on the north side of AMK Tech II beside Ang Mo Kio Avenue 5; travel west, then south down the west side, east beside Ang Mo Kio Industrial Park 2A, and north on the east side to the main entrance. Do not complete the north-side return leg.",
+  "route_points": [
+    {"latitude": 1.37840, "longitude": 103.87040, "label": "start — north side"},
+    {"latitude": 1.37805, "longitude": 103.86955, "label": "north-west corner"},
+    {"latitude": 1.37755, "longitude": 103.86955, "label": "south-west corner"},
+    {"latitude": 1.37755, "longitude": 103.87170, "label": "south-east corner"},
+    {"latitude": 1.37797, "longitude": 103.87165, "label": "end — east-side main entrance"}
+  ],
+  "events": [
+    {
+      "type": "turn",
+      "label": "westbound to southbound at north-west corner",
+      "at_route_point": "north-west corner",
+      "latitude": 1.37805,
+      "longitude": 103.86955,
+      "source": "recorder-confirmed annotated route narrative"
+    },
+    {
+      "type": "turn",
+      "label": "southbound to eastbound at south-west corner",
+      "at_route_point": "south-west corner",
+      "latitude": 1.37755,
+      "longitude": 103.86955,
+      "source": "recorder-confirmed annotated route narrative"
+    },
+    {
+      "type": "turn",
+      "label": "eastbound to northbound at south-east corner",
+      "at_route_point": "south-east corner",
+      "latitude": 1.37755,
+      "longitude": 103.87170,
+      "source": "recorder-confirmed annotated route narrative"
+    },
+    {
+      "type": "end",
+      "label": "stop at east-side main entrance; north-side return not walked",
+      "at_route_point": "end — east-side main entrance",
+      "latitude": 1.37797,
+      "longitude": 103.87165,
+      "source": "recorder-confirmed annotated route narrative"
+    }
+  ],
+  "event_notes": "No independent stop, pause, or backtrack annotations were recorded beyond the incomplete-loop end. Turn events are inferred only from the confirmed corner sequence of the annotated polyline.",
+  "limitations": "Coordinates are a map annotation of the recorder's independently described walking route. They support route-distance metrics and path-proxy edge labels via densify+nearest map-match of this reference (not of the noisy GPS). They are not centimetre-level survey truth or human-labelled OSM street-section IDs."
+}

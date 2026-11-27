@@ -1,0 +1,6 @@
+{
+  "region":"demo-grid",
+  "reference_source":"Synthetic controlled fixture: reference line was defined before deterministic noisy observations.",
+  "reference_points":[{"latitude":1.2830,"longitude":103.8500},{"latitude":1.2837,"longitude":103.8500},{"latitude":1.2844,"longitude":103.8500}],
+  "observations":[{"id":"a","latitude":1.28304,"longitude":103.85008,"accuracy_m":10,"timestamp":"2026-01-01T00:00:00Z"},{"id":"b","latitude":1.28369,"longitude":103.85010,"accuracy_m":10,"timestamp":"2026-01-01T00:00:20Z"},{"id":"c","latitude":1.28443,"longitude":103.84992,"accuracy_m":10,"timestamp":"2026-01-01T00:00:40Z"}]
+}

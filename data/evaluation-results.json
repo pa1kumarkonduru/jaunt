@@ -1,0 +1,40 @@
+{
+  "denominator_observations": 3,
+  "raw_gps": {
+    "count": 3,
+    "mean_m": 10.205,
+    "median_m": 9.944,
+    "p95_m": 11.172,
+    "rmse_m": 10.229
+  },
+  "algorithms": {
+    "nearest": {
+      "count": 3,
+      "mean_m": 7.782,
+      "median_m": 8.893,
+      "p95_m": 11.117,
+      "rmse_m": 8.442,
+      "matched_count": 3,
+      "unmatched_count": 0,
+      "coverage_percent": 100.0,
+      "processing_ms": 0.128,
+      "correctly_matched_percent": null,
+      "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness."
+    },
+    "hmm": {
+      "count": 3,
+      "mean_m": 1.853,
+      "median_m": 1.112,
+      "p95_m": 4.448,
+      "rmse_m": 2.647,
+      "matched_count": 3,
+      "unmatched_count": 0,
+      "coverage_percent": 100.0,
+      "processing_ms": 0.846,
+      "correctly_matched_percent": null,
+      "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness."
+    }
+  },
+  "region": "demo-grid",
+  "reference_source": "Synthetic controlled fixture: reference line was defined before deterministic noisy observations."
+}

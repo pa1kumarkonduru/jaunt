@@ -1,0 +1,6 @@
+7c3640c2c9ed5ef11e7de99c127758f7224eeb34950d537fe397e8e3aa23f750  submission/after-walkthrough.webm
+b01930ab808b7ffb0b51f21893e7e2ad7cb3bc408acacd64576758b3ebf62762  submission/JAUNT Client Guide for client.pdf
+ab6efdf116e5197a008f867576c98d4813a8946fa2e6234a9552c8efe1daee92  data/real/2026-11-25-amk-counterclockwise-partial.gpx
+54b7526238108ef0b773d99a72f1ab0e6f4a330544f33be07702a90802389ec0  data/real/2026-11-24-ang-mo-kio-walk.gpx
+3ab28ec54415b851583697cd797aa52abf3a18947a43791eab78c100976e5d3e  data/real/2026-11-25-amk-reference-evaluation.json
+c4ab9d282f99ed05811a1681adbc3da8a8214781a4d08a57f291a225351344ee  data/real/2026-11-25-amk-counterclockwise-partial-reference.json

@@ -1,0 +1,589 @@
+{
+  "generated_at_sgt": "2026-11-24T16:25:04.320541+08:00",
+  "auditor": "independent-verification",
+  "assignment_md_present": false,
+  "scenarios": [
+    {
+      "scenario": "integrity_manhattan_checksum",
+      "status": "PASS",
+      "detail": "5a0c9aef3bdcfc5f9628e8b60909b6df3f6e9df44f5533e9c50330c17097796c"
+    },
+    {
+      "scenario": "integrity_singapore_checksum",
+      "status": "PASS",
+      "detail": "810cfc2c9445dbc5ead76af6be729972e116cf48637e29139107e0f458754c5b"
+    },
+    {
+      "scenario": "graph_undirected_collapse",
+      "status": "PASS",
+      "detail": {
+        "singapore": {
+          "directed_edge_objects": 1444,
+          "undirected_nx_edges": 1444
+        },
+        "manhattan": {
+          "directed_edge_objects": 4254,
+          "undirected_nx_edges": 4254
+        }
+      }
+    },
+    {
+      "scenario": "docker_data_path_static",
+      "status": "PASS",
+      "detail": "Graph.ROOT uses parents[2]/data; compose mounts ./data to /app/data. In Docker image layout /app/app/graph.py \u2192 ROOT resolves to /data, not /app/data."
+    },
+    {
+      "scenario": "01_noisy_known_route_singapore",
+      "status": "PASS",
+      "detail": {
+        "edge": "1947593969:1947593973:0",
+        "n": 22,
+        "hmm_correct_edge_frac": 0.727,
+        "nearest_correct_edge_frac": 0.955,
+        "hmm_mean_dev_m": 9.477,
+        "nearest_mean_dev_m": 7.201
+      }
+    },
+    {
+      "scenario": "02_parallel_streets",
+      "status": "PASS",
+      "detail": {
+        "separation_m": 28.01,
+        "true_edge": "26782230:249766698:0",
+        "false_edge": "602892324:8137639021:0",
+        "hmm_true_frac": 0.889,
+        "nearest_false_frac": 0.0,
+        "hmm_false_high_confidence": 0
+      }
+    },
+    {
+      "scenario": "03_temporary_gps_loss",
+      "status": "PASS",
+      "detail": {
+        "n": 21,
+        "unmatched": 0,
+        "endpoints_matched": true
+      }
+    },
+    {
+      "scenario": "04_extended_gps_loss",
+      "status": "PASS",
+      "detail": {
+        "gap_flags": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "uncertain_count": 1,
+        "events": []
+      }
+    },
+    {
+      "scenario": "05_genuine_uturn",
+      "status": "PASS",
+      "detail": {
+        "backtrack_events": [
+          {
+            "type": "BACKTRACK",
+            "observation_index": 15,
+            "metres": 18.5
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 18,
+            "metres": 14.6
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 19,
+            "metres": 18.9
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 21,
+            "metres": 19.4
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 22,
+            "metres": 14.5
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 25,
+            "metres": 18.8
+          }
+        ],
+        "matched_frac": 1.0
+      }
+    },
+    {
+      "scenario": "06_sustained_backtracking",
+      "status": "PASS",
+      "detail": {
+        "first_progress": 308.8,
+        "last_progress": 0.0,
+        "backtrack_events": 12
+      }
+    },
+    {
+      "scenario": "07_stationary_jitter",
+      "status": "PASS",
+      "detail": {
+        "max_abs_change_m": 6.4,
+        "zero_change_count": 6,
+        "n": 10
+      }
+    },
+    {
+      "scenario": "08_highly_inaccurate_gps",
+      "status": "PASS",
+      "detail": {
+        "high_frac": 0.0,
+        "low_or_unmatched": 19,
+        "matched": 19
+      }
+    },
+    {
+      "scenario": "09_off_network",
+      "status": "PASS",
+      "detail": {
+        "matched": false
+      }
+    },
+    {
+      "scenario": "10_off_route_recovery",
+      "status": "PASS",
+      "detail": {
+        "far_status": "UNMATCHED",
+        "off_route_events": [],
+        "ends_matched": true
+      }
+    },
+    {
+      "scenario": "11_route_loops",
+      "status": "PASS",
+      "detail": {
+        "wild_overshoot": 0,
+        "events": [
+          {
+            "type": "BACKTRACK",
+            "observation_index": 29,
+            "metres": 25.5
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 33,
+            "metres": 21.0
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 34,
+            "metres": 15.9
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 37,
+            "metres": 14.7
+          },
+          {
+            "type": "BACKTRACK",
+            "observation_index": 40,
+            "metres": 12.6
+          }
+        ],
+        "n": 54
+      }
+    },
+    {
+      "scenario": "12_disconnected_components",
+      "status": "PASS",
+      "detail": {
+        "second_unmatched": true,
+        "segments": 0
+      }
+    },
+    {
+      "scenario": "13_irregular_sampling",
+      "status": "PASS",
+      "detail": {
+        "matched": 6,
+        "n": 6
+      }
+    },
+    {
+      "scenario": "14_same_edge_forward_reverse",
+      "status": "PASS",
+      "detail": {
+        "forward_matched": 27,
+        "reverse_matched": 27,
+        "forward_segments": 26,
+        "reverse_segments": 26
+      }
+    },
+    {
+      "scenario": "manhattan_runtime_osm_match",
+      "status": "PASS",
+      "detail": {
+        "edge": "4942593334:8276468639:0",
+        "matched_frac": 1.0,
+        "n": 12
+      }
+    },
+    {
+      "scenario": "confidence_false_high_risk",
+      "status": "PASS",
+      "detail": {
+        "note": "Tight accuracy on wrong parallel street yields HIGH without route/context check",
+        "level": "LOW",
+        "score": 0.25,
+        "edge": "8137639021:602892324:0",
+        "intended_parallel": "26782230:249766698:0"
+      }
+    },
+    {
+      "scenario": "confidence_not_calibrated_disclaimer",
+      "status": "PASS",
+      "detail": "Heuristic score; it is not a calibrated probability of correctness."
+    }
+  ],
+  "expanded_evaluation": {
+    "singapore_long_sigma8": {
+      "denominator_observations": 32,
+      "raw_gps": {
+        "count": 32,
+        "mean_m": 8.604,
+        "median_m": 8.653,
+        "p95_m": 18.773,
+        "rmse_m": 9.778
+      },
+      "algorithms": {
+        "nearest": {
+          "count": 32,
+          "mean_m": 5.968,
+          "median_m": 5.703,
+          "p95_m": 12.041,
+          "rmse_m": 7.523,
+          "matched_count": 32,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 1.277,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 93.75,
+          "reference_edge_id": "1947593969:1947593973:0"
+        },
+        "hmm": {
+          "count": 32,
+          "mean_m": 6.429,
+          "median_m": 4.356,
+          "p95_m": 19.49,
+          "rmse_m": 9.782,
+          "matched_count": 32,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 5.089,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 90.62,
+          "reference_edge_id": "1947593969:1947593973:0"
+        }
+      },
+      "n_observations": 32,
+      "sigma_m": 8
+    },
+    "singapore_long_sigma20": {
+      "denominator_observations": 32,
+      "raw_gps": {
+        "count": 32,
+        "mean_m": 26.278,
+        "median_m": 25.906,
+        "p95_m": 47.948,
+        "rmse_m": 28.886
+      },
+      "algorithms": {
+        "nearest": {
+          "count": 32,
+          "mean_m": 19.044,
+          "median_m": 18.374,
+          "p95_m": 40.085,
+          "rmse_m": 22.319,
+          "matched_count": 32,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 2.425,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 90.62,
+          "reference_edge_id": "1947593969:1947593973:0"
+        },
+        "hmm": {
+          "count": 32,
+          "mean_m": 27.468,
+          "median_m": 20.285,
+          "p95_m": 79.702,
+          "rmse_m": 35.819,
+          "matched_count": 32,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 12.228,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 53.12,
+          "reference_edge_id": "1947593969:1947593973:0"
+        }
+      },
+      "n_observations": 32,
+      "sigma_m": 20
+    },
+    "manhattan_long_sigma8": {
+      "denominator_observations": 17,
+      "raw_gps": {
+        "count": 17,
+        "mean_m": 8.111,
+        "median_m": 7.106,
+        "p95_m": 21.193,
+        "rmse_m": 9.862
+      },
+      "algorithms": {
+        "nearest": {
+          "count": 17,
+          "mean_m": 5.905,
+          "median_m": 5.046,
+          "p95_m": 19.607,
+          "rmse_m": 7.288,
+          "matched_count": 17,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 1.972,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 23.53,
+          "reference_edge_id": "4942593334:8276468639:0"
+        },
+        "hmm": {
+          "count": 17,
+          "mean_m": 8.067,
+          "median_m": 5.71,
+          "p95_m": 22.866,
+          "rmse_m": 9.569,
+          "matched_count": 17,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 41.133,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 0.0,
+          "reference_edge_id": "4942593334:8276468639:0"
+        }
+      },
+      "n_observations": 17,
+      "sigma_m": 8
+    },
+    "manhattan_long_sigma25": {
+      "denominator_observations": 17,
+      "raw_gps": {
+        "count": 17,
+        "mean_m": 31.299,
+        "median_m": 28.9,
+        "p95_m": 64.049,
+        "rmse_m": 35.341
+      },
+      "algorithms": {
+        "nearest": {
+          "count": 17,
+          "mean_m": 31.913,
+          "median_m": 29.506,
+          "p95_m": 80.727,
+          "rmse_m": 39.612,
+          "matched_count": 17,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 7.656,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 0.0,
+          "reference_edge_id": "4942593334:8276468639:0"
+        },
+        "hmm": {
+          "count": 17,
+          "mean_m": 29.872,
+          "median_m": 29.506,
+          "p95_m": 72.552,
+          "rmse_m": 36.143,
+          "matched_count": 17,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 86.528,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 0.0,
+          "reference_edge_id": "4942593334:8276468639:0"
+        }
+      },
+      "n_observations": 17,
+      "sigma_m": 25
+    },
+    "hmm_vs_nearest_stress": {
+      "denominator_observations": 5,
+      "raw_gps": {
+        "count": 5,
+        "mean_m": 32.04,
+        "median_m": 39.919,
+        "p95_m": 65.015,
+        "rmse_m": 40.458
+      },
+      "algorithms": {
+        "nearest": {
+          "count": 5,
+          "mean_m": 30.027,
+          "median_m": 18.745,
+          "p95_m": 65.712,
+          "rmse_m": 40.514,
+          "matched_count": 5,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 2.026,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 60.0
+        },
+        "hmm": {
+          "count": 5,
+          "mean_m": 42.026,
+          "median_m": 49.82,
+          "p95_m": 63.41,
+          "rmse_m": 47.624,
+          "matched_count": 5,
+          "unmatched_count": 0,
+          "coverage_percent": 100.0,
+          "processing_ms": 5.108,
+          "correctly_matched_percent": null,
+          "correctness_note": "Street correctness requires independently labeled reference edges; coordinate-reference deviation is not proof of edge correctness.",
+          "correct_edge_percent": 0.0
+        }
+      }
+    },
+    "hmm_worse_than_nearest_detected": true
+  },
+  "api_import": [
+    {
+      "test": "valid_csv",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "test": "valid_gpx",
+      "status": "PASS",
+      "detail": {
+        "status": 200,
+        "accuracy_m_from_hdop": null,
+        "hdop_misused_as_metres": false
+      }
+    },
+    {
+      "test": "malformed_csv",
+      "status": "PASS",
+      "detail": 422
+    },
+    {
+      "test": "malformed_gpx",
+      "status": "PASS",
+      "detail": 422
+    },
+    {
+      "test": "missing_optional_accuracy",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "test": "invalid_coordinates",
+      "status": "PASS",
+      "detail": 422
+    },
+    {
+      "test": "empty_input",
+      "status": "PASS",
+      "detail": 422
+    },
+    {
+      "test": "duplicate_timestamps_accepted",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "test": "observation_order_not_sorted",
+      "status": "FAIL",
+      "detail": {
+        "note": "API preserves input order and does not sort by timestamp; reverse-chronological input is processed as-is",
+        "ids": [
+          "earlier",
+          "later"
+        ]
+      }
+    },
+    {
+      "test": "out_of_region",
+      "status": "PASS",
+      "detail": "UNMATCHED"
+    },
+    {
+      "test": "upload_size_limit",
+      "status": "FAIL",
+      "detail": "No explicit multipart file-size cap in import endpoints; MatchRequest caps observations at 10000"
+    },
+    {
+      "test": "wrong_extension_csv",
+      "status": "PASS",
+      "detail": 415
+    }
+  ],
+  "progress_confidence": [
+    {
+      "check": "off_route_not_forced",
+      "status": "PASS",
+      "detail": {
+        "status": "OFF_ROUTE",
+        "progress_m": null,
+        "completion_percent": null,
+        "remaining_m": null,
+        "offset_m": 122.7,
+        "signed_change_m": null
+      }
+    },
+    {
+      "check": "missing_gps_uncertain",
+      "status": "PASS",
+      "detail": {
+        "status": "UNCERTAIN",
+        "reason": "unmatched observation or signal gap"
+      }
+    },
+    {
+      "check": "ambiguity_effect",
+      "status": "PASS",
+      "detail": {
+        "level": "LOW",
+        "score": 0.25,
+        "n_candidates": 4,
+        "gap_to_second_m": 0.0
+      }
+    }
+  ],
+  "errors": [],
+  "scenario_summary": {
+    "PASS": 21
+  },
+  "api_summary": {
+    "PASS": 10,
+    "FAIL": 2
+  },
+  "progress_summary": {
+    "PASS": 3
+  }
+}

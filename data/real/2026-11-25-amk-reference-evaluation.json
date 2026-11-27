@@ -1,0 +1,137 @@
+{
+  "denominator_observations": 845,
+  "raw_gps": {
+    "count": 845,
+    "mean_m": 100.047,
+    "median_m": 83.434,
+    "p95_m": 248.994,
+    "rmse_m": 131.561
+  },
+  "algorithms": {
+    "nearest": {
+      "count": 845,
+      "mean_m": 99.706,
+      "median_m": 79.974,
+      "p95_m": 238.305,
+      "rmse_m": 128.997,
+      "matched_count": 845,
+      "unmatched_count": 0,
+      "coverage_percent": 100.0,
+      "processing_ms": 85.301,
+      "correct_edge_count": 68,
+      "correctly_matched_percent": 8.05,
+      "correctness_note": "Edge labels are derived by densifying the recorder-annotated reference polyline and nearest-edge map-matching that clean geometry onto the OSM network \u2014 not from the noisy GPS and not from human street-section IDs. Treat as path-proxy labels."
+    },
+    "hmm": {
+      "count": 845,
+      "mean_m": 104.22,
+      "median_m": 99.956,
+      "p95_m": 238.305,
+      "rmse_m": 132.353,
+      "matched_count": 845,
+      "unmatched_count": 0,
+      "coverage_percent": 100.0,
+      "processing_ms": 555.032,
+      "correct_edge_count": 110,
+      "correctly_matched_percent": 13.02,
+      "correctness_note": "Edge labels are derived by densifying the recorder-annotated reference polyline and nearest-edge map-matching that clean geometry onto the OSM network \u2014 not from the noisy GPS and not from human street-section IDs. Treat as path-proxy labels."
+    },
+    "hmm_uncertain": {
+      "count": 818,
+      "mean_m": 100.74,
+      "median_m": 83.835,
+      "p95_m": 238.439,
+      "rmse_m": 130.331,
+      "matched_count": 818,
+      "unmatched_count": 27,
+      "coverage_percent": 96.8,
+      "processing_ms": 556.861,
+      "correct_edge_count": 69,
+      "correctly_matched_percent": 8.17,
+      "correctness_note": "Edge labels are derived by densifying the recorder-annotated reference polyline and nearest-edge map-matching that clean geometry onto the OSM network \u2014 not from the noisy GPS and not from human street-section IDs. Treat as path-proxy labels."
+    }
+  },
+  "reference_path_labels": {
+    "method": "densify+nearest-edge map-match of annotated reference polyline",
+    "densified_points": 53,
+    "unmatched_densified_points": 2,
+    "ordered_edge_ids": [
+      "13475787891:13475787882:0",
+      "13475787882:13475787891:0",
+      "13475787891:13475787882:0",
+      "13475787882:13475787891:0",
+      "8230039241:13475787891:0",
+      "5235562827:4593474541:0",
+      "13475787891:13475787896:0",
+      "8654108606:13475787893:0",
+      "13475787893:8654108606:0",
+      "8654108606:13475787893:0",
+      "13475787893:8654108606:0",
+      "8654108606:13475787893:0",
+      "13475787893:8654108606:0",
+      "8654108606:13475787893:0",
+      "13475787893:8654108606:0",
+      "8229681111:13475787893:0",
+      "8212415500:8654108605:0",
+      "8654108605:8212415500:0",
+      "8212415500:8654108605:0",
+      "8654108605:8212415500:0",
+      "8212415500:8654108605:0",
+      "8229681111:8212415500:0",
+      "247653127:5235561719:0",
+      "247653127:5841391983:0",
+      "5235561688:247653127:0",
+      "247653127:5235561688:0",
+      "8229681110:8212415504:0"
+    ],
+    "unique_physical_edges": 12,
+    "note": "Edge labels are derived by densifying the recorder-annotated reference polyline and nearest-edge map-matching that clean geometry onto the OSM network \u2014 not from the noisy GPS and not from human street-section IDs. Treat as path-proxy labels."
+  },
+  "events": [
+    {
+      "type": "turn",
+      "label": "westbound to southbound at north-west corner",
+      "at_route_point": "north-west corner",
+      "latitude": 1.37805,
+      "longitude": 103.86955,
+      "source": "recorder-confirmed annotated route narrative"
+    },
+    {
+      "type": "turn",
+      "label": "southbound to eastbound at south-west corner",
+      "at_route_point": "south-west corner",
+      "latitude": 1.37755,
+      "longitude": 103.86955,
+      "source": "recorder-confirmed annotated route narrative"
+    },
+    {
+      "type": "turn",
+      "label": "eastbound to northbound at south-east corner",
+      "at_route_point": "south-east corner",
+      "latitude": 1.37755,
+      "longitude": 103.8717,
+      "source": "recorder-confirmed annotated route narrative"
+    },
+    {
+      "type": "end",
+      "label": "stop at east-side main entrance; north-side return not walked",
+      "at_route_point": "end \u2014 east-side main entrance",
+      "latitude": 1.37797,
+      "longitude": 103.87165,
+      "source": "recorder-confirmed annotated route narrative"
+    }
+  ],
+  "recording": "2026-11-25-amk-counterclockwise-partial.gpx",
+  "recording_sha256": "ab6efdf116e5197a008f867576c98d4813a8946fa2e6234a9552c8efe1daee92",
+  "region": "singapore-amk",
+  "reference_source": "Route sketched and confirmed by the recorder on 25 Nov 2026 before matcher evaluation.",
+  "reference_description": "Start on the north side of AMK Tech II beside Ang Mo Kio Avenue 5; travel west, then south down the west side, east beside Ang Mo Kio Industrial Park 2A, and north on the east side to the main entrance. Do not complete the north-side return leg.",
+  "reference_limitations": "Coordinates are a map annotation of the recorder's independently described walking route. They support route-distance metrics and path-proxy edge labels via densify+nearest map-match of this reference (not of the noisy GPS). They are not centimetre-level survey truth or human-labelled OSM street-section IDs.",
+  "event_notes": "No independent stop, pause, or backtrack annotations were recorded beyond the incomplete-loop end. Turn events are inferred only from the confirmed corner sequence of the annotated polyline.",
+  "grading": {
+    "hmm_improves_route_distance_vs_nearest": false,
+    "hmm_improves_correct_edge_vs_nearest": true,
+    "default_algorithm_recommendation": "nearest",
+    "framing": "Honest graded package: report route-distance and path-proxy edge metrics; do not claim HMM primacy when metrics show otherwise."
+  }
+}

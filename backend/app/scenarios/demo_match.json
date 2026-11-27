@@ -1,0 +1,1 @@
+{"region":"demo-grid","algorithm":"hmm","observations":[{"id":"a","latitude":1.28301,"longitude":103.85002,"timestamp":"2026-11-24T09:00:00Z","accuracy_m":12},{"id":"b","latitude":1.28371,"longitude":103.85009,"timestamp":"2026-11-24T09:00:20Z","accuracy_m":12},{"id":"c","latitude":1.28439,"longitude":103.85003,"timestamp":"2026-11-24T09:00:40Z","accuracy_m":12}]}

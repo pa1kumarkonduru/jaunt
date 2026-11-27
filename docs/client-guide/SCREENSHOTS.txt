@@ -1,0 +1,21 @@
+Captured 2026-11-27 15:52:00 +08
+URL=http://localhost:5173/
+case-00-overview.png
+case-01-zigzag-hmm.png
+case-01b-zigzag-nearest-default.png
+case-02-real-gpx-upload.png
+case-02b-real-gpx-matched-nearest.png
+case-03-low-confidence-amk-hmm.png
+case-04a-mode-nearest.png
+case-04b-mode-hmm.png
+case-04c-mode-hmm-uncertain.png
+case-05a-online-tiles.png
+case-05b-offline-tiles.png
+case-06-coverage-warning.png
+case-07-edge-missing-gps.png
+case-08-edge-u-turn.png
+case-09-edge-inaccurate.png
+case-10-edge-off-network.png
+case-11-edge-manhattan-parallel-jump.png
+case-12-edge-noisy-walk-nearest.png
+case-12b-edge-noisy-walk-hmm.png

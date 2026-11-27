@@ -1,0 +1,2438 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d19" for="edge" attr.name="tunnel" attr.type="string" />
+  <key id="d18" for="edge" attr.name="service" attr.type="string" />
+  <key id="d17" for="edge" attr.name="access" attr.type="string" />
+  <key id="d16" for="edge" attr.name="geometry" attr.type="string" />
+  <key id="d15" for="edge" attr.name="lanes" attr.type="string" />
+  <key id="d14" for="edge" attr.name="length" attr.type="string" />
+  <key id="d13" for="edge" attr.name="reversed" attr.type="string" />
+  <key id="d12" for="edge" attr.name="oneway" attr.type="string" />
+  <key id="d11" for="edge" attr.name="name" attr.type="string" />
+  <key id="d10" for="edge" attr.name="maxspeed" attr.type="string" />
+  <key id="d9" for="edge" attr.name="highway" attr.type="string" />
+  <key id="d8" for="edge" attr.name="osmid" attr.type="string" />
+  <key id="d7" for="node" attr.name="street_count" attr.type="string" />
+  <key id="d6" for="node" attr.name="highway" attr.type="string" />
+  <key id="d5" for="node" attr.name="x" attr.type="string" />
+  <key id="d4" for="node" attr.name="y" attr.type="string" />
+  <key id="d3" for="graph" attr.name="simplified" attr.type="string" />
+  <key id="d2" for="graph" attr.name="crs" attr.type="string" />
+  <key id="d1" for="graph" attr.name="created_with" attr.type="string" />
+  <key id="d0" for="graph" attr.name="created_date" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="231864848">
+      <data key="d4">1.3787577</data>
+      <data key="d5">103.8717292</data>
+      <data key="d6">traffic_signals</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="231867514">
+      <data key="d4">1.3786233</data>
+      <data key="d5">103.8717264</data>
+      <data key="d6">traffic_signals</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="247653127">
+      <data key="d4">1.3776378</data>
+      <data key="d5">103.8716842</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="256409459">
+      <data key="d4">1.3774754</data>
+      <data key="d5">103.8683538</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="2391522163">
+      <data key="d4">1.3787705</data>
+      <data key="d5">103.8697972</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="3577968419">
+      <data key="d4">1.3799653</data>
+      <data key="d5">103.8698255</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="3902812155">
+      <data key="d4">1.3788482</data>
+      <data key="d5">103.8715729</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="4593209153">
+      <data key="d4">1.3786759</data>
+      <data key="d5">103.8698845</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="4593474541">
+      <data key="d4">1.3775364</data>
+      <data key="d5">103.8695761</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="4732809656">
+      <data key="d4">1.3787728</data>
+      <data key="d5">103.8698779</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="5235561688">
+      <data key="d4">1.3779569</data>
+      <data key="d5">103.8716985</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235561689">
+      <data key="d4">1.3779443</data>
+      <data key="d5">103.8719526</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235561718">
+      <data key="d4">1.3771495</data>
+      <data key="d5">103.8719291</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235561719">
+      <data key="d4">1.3771634</data>
+      <data key="d5">103.8716547</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235561720">
+      <data key="d4">1.3776832</data>
+      <data key="d5">103.8693003</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235562827">
+      <data key="d4">1.3775237</data>
+      <data key="d5">103.8693082</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235562829">
+      <data key="d4">1.3782583</data>
+      <data key="d5">103.8683255</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235562832">
+      <data key="d4">1.3765085</data>
+      <data key="d5">103.8686984</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5235562836">
+      <data key="d4">1.3765658</data>
+      <data key="d5">103.8681837</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5268884586">
+      <data key="d4">1.3773312</data>
+      <data key="d5">103.8695917</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5686672562">
+      <data key="d4">1.3763252</data>
+      <data key="d5">103.8709311</data>
+      <data key="d7">1</data>
+    </node>
+    <node id="5841391977">
+      <data key="d4">1.3786258</data>
+      <data key="d5">103.8717955</data>
+      <data key="d6">traffic_signals</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="5841391978">
+      <data key="d4">1.3771602</data>
+      <data key="d5">103.8717082</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="5841391982">
+      <data key="d4">1.3779532</data>
+      <data key="d5">103.8717519</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="5841391983">
+      <data key="d4">1.3776398</data>
+      <data key="d5">103.8717395</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5841392086">
+      <data key="d4">1.3787609</data>
+      <data key="d5">103.8717939</data>
+      <data key="d6">traffic_signals</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="5980636445">
+      <data key="d4">1.3771568</data>
+      <data key="d5">103.8717639</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="6062687316">
+      <data key="d4">1.379252</data>
+      <data key="d5">103.8711655</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6062687319">
+      <data key="d4">1.3792226</data>
+      <data key="d5">103.8706633</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6062687324">
+      <data key="d4">1.3796432</data>
+      <data key="d5">103.8698387</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="6779791714">
+      <data key="d4">1.3788721</data>
+      <data key="d5">103.8712169</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779791715">
+      <data key="d4">1.3789574</data>
+      <data key="d5">103.8712103</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779791729">
+      <data key="d4">1.3790867</data>
+      <data key="d5">103.8711322</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="6779791743">
+      <data key="d4">1.3794518</data>
+      <data key="d5">103.8704216</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779791746">
+      <data key="d4">1.379582</data>
+      <data key="d5">103.8707998</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779791755">
+      <data key="d4">1.3794179</data>
+      <data key="d5">103.8719928</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="6779791772">
+      <data key="d4">1.3792346</data>
+      <data key="d5">103.8710479</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779791778">
+      <data key="d4">1.3794691</data>
+      <data key="d5">103.8694403</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779792712">
+      <data key="d4">1.3791192</data>
+      <data key="d5">103.8683983</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="6779792715">
+      <data key="d4">1.3787531</data>
+      <data key="d5">103.8684784</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="7030431829">
+      <data key="d4">1.3761829</data>
+      <data key="d5">103.8717788</data>
+      <data key="d7">1</data>
+    </node>
+    <node id="8164462509">
+      <data key="d4">1.3785142</data>
+      <data key="d5">103.8716309</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8167853309">
+      <data key="d4">1.3785147</data>
+      <data key="d5">103.8718638</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8212362344">
+      <data key="d4">1.3785136</data>
+      <data key="d5">103.8715232</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8212415500">
+      <data key="d4">1.377533</data>
+      <data key="d5">103.8716369</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8212415504">
+      <data key="d4">1.3777409</data>
+      <data key="d5">103.8716108</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8212415505">
+      <data key="d4">1.377554</data>
+      <data key="d5">103.8683514</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681088">
+      <data key="d4">1.3779459</data>
+      <data key="d5">103.8718204</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681089">
+      <data key="d4">1.3787503</data>
+      <data key="d5">103.8715817</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681090">
+      <data key="d4">1.3786156</data>
+      <data key="d5">103.8715936</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681091">
+      <data key="d4">1.3785144</data>
+      <data key="d5">103.8717277</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681092">
+      <data key="d4">1.3785158</data>
+      <data key="d5">103.8717891</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681093">
+      <data key="d4">1.3786269</data>
+      <data key="d5">103.8718599</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681094">
+      <data key="d4">1.378764</data>
+      <data key="d5">103.871855</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8229681104">
+      <data key="d4">1.3788581</data>
+      <data key="d5">103.8718517</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8229681110">
+      <data key="d4">1.378381</data>
+      <data key="d5">103.8716514</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8229681111">
+      <data key="d4">1.3776355</data>
+      <data key="d5">103.8716403</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8230039241">
+      <data key="d4">1.377605</data>
+      <data key="d5">103.8693044</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8230039242">
+      <data key="d4">1.3774393</data>
+      <data key="d5">103.8695835</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8230074661">
+      <data key="d4">1.379929</data>
+      <data key="d5">103.8698877</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8230085388">
+      <data key="d4">1.3799664</data>
+      <data key="d5">103.8698862</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8230085390">
+      <data key="d4">1.3796441</data>
+      <data key="d5">103.8699166</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8230085391">
+      <data key="d4">1.3796399</data>
+      <data key="d5">103.8697606</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8230085392">
+      <data key="d4">1.3787785</data>
+      <data key="d5">103.8699581</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="8654108596">
+      <data key="d4">1.3767983</data>
+      <data key="d5">103.8714657</data>
+      <data key="d7">1</data>
+    </node>
+    <node id="8654108605">
+      <data key="d4">1.3774439</data>
+      <data key="d5">103.8696784</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="8654108606">
+      <data key="d4">1.3775395</data>
+      <data key="d5">103.8696738</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="10827066504">
+      <data key="d4">1.376306</data>
+      <data key="d5">103.8710425</data>
+      <data key="d7">1</data>
+    </node>
+    <node id="13475759600">
+      <data key="d4">1.3778229</data>
+      <data key="d5">103.8683434</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="13475787801">
+      <data key="d4">1.3776079</data>
+      <data key="d5">103.8680913</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787809">
+      <data key="d4">1.3776023</data>
+      <data key="d5">103.86835</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787865">
+      <data key="d4">1.378514</data>
+      <data key="d5">103.8716027</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787882">
+      <data key="d4">1.3780815</data>
+      <data key="d5">103.870687</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787883">
+      <data key="d4">1.3781177</data>
+      <data key="d5">103.871561</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787891">
+      <data key="d4">1.3776217</data>
+      <data key="d5">103.8696295</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="13475787893">
+      <data key="d4">1.3775878</data>
+      <data key="d5">103.870702</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787896">
+      <data key="d4">1.3775382</data>
+      <data key="d5">103.869634</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787897">
+      <data key="d4">1.3776767</data>
+      <data key="d5">103.8706993</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <node id="13475787902">
+      <data key="d4">1.3777406</data>
+      <data key="d5">103.8706974</data>
+      <data key="d7">3</data>
+    </node>
+    <node id="13475787909">
+      <data key="d4">1.3784203</data>
+      <data key="d5">103.8710742</data>
+      <data key="d7">1</data>
+    </node>
+    <node id="14077188617">
+      <data key="d4">1.3799631</data>
+      <data key="d5">103.8697514</data>
+      <data key="d6">crossing</data>
+      <data key="d7">4</data>
+    </node>
+    <edge source="231864848" target="231867514" id="0">
+      <data key="d8">475337485</data>
+      <data key="d9">tertiary</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">14.94786021355036</data>
+    </edge>
+    <edge source="231864848" target="5841392086" id="0">
+      <data key="d8">617971409</data>
+      <data key="d9">primary</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">7.201035538946604</data>
+    </edge>
+    <edge source="231864848" target="8229681089" id="0">
+      <data key="d8">634146203</data>
+      <data key="d9">primary</data>
+      <data key="d15">4</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">16.417160184295867</data>
+    </edge>
+    <edge source="231867514" target="8229681090" id="0">
+      <data key="d8">75236702</data>
+      <data key="d9">primary</data>
+      <data key="d15">3</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">14.787241174499849</data>
+    </edge>
+    <edge source="231867514" target="8229681091" id="0">
+      <data key="d8">475337484</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">12.11000689598859</data>
+    </edge>
+    <edge source="231867514" target="231864848" id="0">
+      <data key="d8">475337485</data>
+      <data key="d9">tertiary</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">14.94786021355036</data>
+    </edge>
+    <edge source="231867514" target="5841391977" id="0">
+      <data key="d8">631843478</data>
+      <data key="d9">primary</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">7.686384690823794</data>
+    </edge>
+    <edge source="247653127" target="8229681111" id="0">
+      <data key="d8">632235640</data>
+      <data key="d9">residential</data>
+      <data key="d15">3</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">4.8867500978496805</data>
+    </edge>
+    <edge source="247653127" target="5235561688" id="0">
+      <data key="d8">632235641</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">35.51794154081783</data>
+    </edge>
+    <edge source="247653127" target="5841391983" id="0">
+      <data key="d8">632235642</data>
+      <data key="d9">residential</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">6.151332099863498</data>
+    </edge>
+    <edge source="247653127" target="5235561719" id="0">
+      <data key="d8">[161743344, 632238467]</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">52.85322472695767</data>
+      <data key="d16">LINESTRING (103.8716842 1.3776378, 103.8716582 1.3772103, 103.8716547 1.3771634)</data>
+    </edge>
+    <edge source="256409459" target="5235562827" id="0">
+      <data key="d8">23680157</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">106.22977098042695</data>
+    </edge>
+    <edge source="256409459" target="8212415505" id="0">
+      <data key="d8">541428089</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.744004601647356</data>
+    </edge>
+    <edge source="2391522163" target="4732809656" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.974490020127437</data>
+    </edge>
+    <edge source="2391522163" target="8230085391" id="0">
+      <data key="d8">885010479</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">96.7585822407639</data>
+    </edge>
+    <edge source="2391522163" target="6779792715" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">147.0054628977959</data>
+      <data key="d16">LINESTRING (103.8697972 1.3787705, 103.868851 1.3787189, 103.8685923 1.3787529, 103.8684784 1.3787531)</data>
+    </edge>
+    <edge source="3577968419" target="8230085388" id="0">
+      <data key="d8">751768364</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Seletar Green View</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">6.748692539158135</data>
+    </edge>
+    <edge source="3577968419" target="14077188617" id="0">
+      <data key="d8">1547735113</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Green</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.240797731558473</data>
+    </edge>
+    <edge source="3577968419" target="6062687324" id="0">
+      <data key="d8">645291697</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Road</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">35.84617327836286</data>
+      <data key="d16">LINESTRING (103.8698255 1.3799653, 103.8698358 1.3797039, 103.8698387 1.3796432)</data>
+    </edge>
+    <edge source="3902812155" target="8229681104" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">31.011756998488792</data>
+    </edge>
+    <edge source="3902812155" target="8229681089" id="0">
+      <data key="d8">386929838</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.929863139201386</data>
+    </edge>
+    <edge source="3902812155" target="6779791714" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">39.730757779183385</data>
+      <data key="d16">LINESTRING (103.8715729 1.3788482, 103.8715085 1.3788445, 103.8712169 1.3788721)</data>
+    </edge>
+    <edge source="4593209153" target="4732809656" id="0">
+      <data key="d8">789150787</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Road</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.799753331875989</data>
+    </edge>
+    <edge source="4593209153" target="8229681089" id="0">
+      <data key="d8">[631841360, 634146203]</data>
+      <data key="d9">primary</data>
+      <data key="d15">['4', '3']</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">188.84704530968287</data>
+      <data key="d16">LINESTRING (103.8698845 1.3786759, 103.8710449 1.378726, 103.8715817 1.3787503)</data>
+    </edge>
+    <edge source="4593474541" target="8230039242" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.828333661986003</data>
+    </edge>
+    <edge source="4593474541" target="13475787896" id="0">
+      <data key="d8">635671590</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">6.439445960188436</data>
+    </edge>
+    <edge source="4593474541" target="5235562827" id="0">
+      <data key="d8">645299588</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">29.81401724222247</data>
+    </edge>
+    <edge source="4732809656" target="2391522163" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.974490020127437</data>
+    </edge>
+    <edge source="4732809656" target="8230085392" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.937765117690805</data>
+    </edge>
+    <edge source="4732809656" target="4593209153" id="0">
+      <data key="d8">789150787</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Road</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.799753331875989</data>
+    </edge>
+    <edge source="4732809656" target="6062687324" id="0">
+      <data key="d8">[645291697, 789150786, 789150787]</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Road</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">96.88441789423206</data>
+      <data key="d16">LINESTRING (103.8698779 1.3787728, 103.8698547 1.3792545, 103.8698439 1.3795513, 103.8698387 1.3796432)</data>
+    </edge>
+    <edge source="5235561688" target="247653127" id="0">
+      <data key="d8">632235641</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">35.51794154081783</data>
+    </edge>
+    <edge source="5235561688" target="5841391982" id="0">
+      <data key="d8">632834753</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">5.950340770882254</data>
+    </edge>
+    <edge source="5235561688" target="8229681091" id="0">
+      <data key="d8">[632235644, 475337484]</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">62.07734284089696</data>
+      <data key="d16">LINESTRING (103.8716985 1.3779569, 103.8717061 1.3780753, 103.8717277 1.3785144)</data>
+    </edge>
+    <edge source="5235561689" target="8229681088" id="0">
+      <data key="d8">541428075</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">14.696816026885543</data>
+    </edge>
+    <edge source="5235561689" target="5235561718" id="0">
+      <data key="d8">646789761</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">88.41645256630474</data>
+    </edge>
+    <edge source="5235561718" target="5980636445" id="0">
+      <data key="d8">541428082</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">18.38205288170139</data>
+    </edge>
+    <edge source="5235561718" target="5235561689" id="0">
+      <data key="d8">646789761</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">88.41645256630474</data>
+    </edge>
+    <edge source="5235561719" target="5841391978" id="0">
+      <data key="d8">634046004</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">5.957853663299398</data>
+    </edge>
+    <edge source="5235561719" target="247653127" id="0">
+      <data key="d8">[161743344, 632238467]</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">52.85322472695767</data>
+      <data key="d16">LINESTRING (103.8716547 1.3771634, 103.8716582 1.3772103, 103.8716842 1.3776378)</data>
+    </edge>
+    <edge source="5235561720" target="13475759600" id="0">
+      <data key="d8">541428084</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d13">False</data>
+      <data key="d14">118.09108536736991</data>
+      <data key="d16">LINESTRING (103.8693003 1.3776832, 103.8684729 1.3776438, 103.8684284 1.3776703, 103.8684042 1.3776982, 103.8683989 1.3777571, 103.8683434 1.3778229)</data>
+    </edge>
+    <edge source="5235561720" target="5235562829" id="0">
+      <data key="d8">541428086</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d13">True</data>
+      <data key="d14">169.7522841783216</data>
+      <data key="d16">LINESTRING (103.8693003 1.3776832, 103.8692673 1.3782358, 103.8692583 1.378262, 103.8692398 1.3782832, 103.8692092 1.3782951, 103.8686082 1.378278, 103.8683255 1.3782583)</data>
+    </edge>
+    <edge source="5235561720" target="8230039241" id="0">
+      <data key="d8">646795731</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">8.70765814124174</data>
+      <data key="d16">LINESTRING (103.8693003 1.3776832, 103.8693034 1.3776295, 103.8693044 1.377605)</data>
+    </edge>
+    <edge source="5235562827" target="256409459" id="0">
+      <data key="d8">23680157</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">106.22977098042695</data>
+    </edge>
+    <edge source="5235562827" target="4593474541" id="0">
+      <data key="d8">645299588</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">29.81401724222247</data>
+    </edge>
+    <edge source="5235562827" target="8230039241" id="0">
+      <data key="d8">646795731</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">9.050024107669586</data>
+    </edge>
+    <edge source="5235562829" target="13475787801" id="0">
+      <data key="d8">541428085</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d13">True</data>
+      <data key="d14">241.04437333513738</data>
+      <data key="d16">LINESTRING (103.8683255 1.3782583, 103.8674795 1.3782235, 103.8674278 1.3781994, 103.8674017 1.378169, 103.8673863 1.3781182, 103.867411 1.3776619, 103.8674261 1.3776269, 103.8674519 1.3776057, 103.8674937 1.3775892, 103.8680913 1.3776079)</data>
+    </edge>
+    <edge source="5235562829" target="5235561720" id="0">
+      <data key="d8">541428086</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d13">False</data>
+      <data key="d14">169.7522841783216</data>
+      <data key="d16">LINESTRING (103.8683255 1.3782583, 103.8686082 1.378278, 103.8692092 1.3782951, 103.8692398 1.3782832, 103.8692583 1.378262, 103.8692673 1.3782358, 103.8693003 1.3776832)</data>
+    </edge>
+    <edge source="5235562829" target="13475759600" id="0">
+      <data key="d8">[541428088, 646795730, 541428087]</data>
+      <data key="d9">service</data>
+      <data key="d18">driveway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">48.4552160722541</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.8683255 1.3782583, 103.8683277 1.3782035, 103.8683335 1.3780633, 103.8683434 1.3778229)</data>
+    </edge>
+    <edge source="5235562832" target="5235562836" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">73.09368237894576</data>
+      <data key="d16">LINESTRING (103.8686984 1.3765085, 103.8684052 1.3763867, 103.8683248 1.3763733, 103.8682792 1.376384, 103.8682416 1.3764108, 103.8681837 1.3765658)</data>
+    </edge>
+    <edge source="5235562832" target="5235562836" id="1">
+      <data key="d8">541428090</data>
+      <data key="d9">service</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">61.96796078551647</data>
+      <data key="d16">LINESTRING (103.8686984 1.3765085, 103.8686514 1.3765784, 103.8686192 1.3765945, 103.8683322 1.3765878, 103.8681837 1.3765658)</data>
+    </edge>
+    <edge source="5235562832" target="5268884586" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">173.99381524726584</data>
+      <data key="d16">LINESTRING (103.8686984 1.3765085, 103.8691053 1.3766522, 103.8692099 1.3766495, 103.8693038 1.3766548, 103.8695211 1.3766736, 103.8696017 1.3767092, 103.8696241 1.3767545, 103.8696275 1.3768236, 103.8695917 1.3773312)</data>
+    </edge>
+    <edge source="5235562836" target="5235562832" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">73.09368237894577</data>
+      <data key="d16">LINESTRING (103.8681837 1.3765658, 103.8682416 1.3764108, 103.8682792 1.376384, 103.8683248 1.3763733, 103.8684052 1.3763867, 103.8686984 1.3765085)</data>
+    </edge>
+    <edge source="5235562836" target="5235562832" id="1">
+      <data key="d8">541428090</data>
+      <data key="d9">service</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">61.96796078551647</data>
+      <data key="d16">LINESTRING (103.8681837 1.3765658, 103.8683322 1.3765878, 103.8686192 1.3765945, 103.8686514 1.3765784, 103.8686984 1.3765085)</data>
+    </edge>
+    <edge source="5268884586" target="8230039242" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">12.054701617317527</data>
+    </edge>
+    <edge source="5268884586" target="5235562832" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">173.99381524726584</data>
+      <data key="d16">LINESTRING (103.8695917 1.3773312, 103.8696275 1.3768236, 103.8696241 1.3767545, 103.8696017 1.3767092, 103.8695211 1.3766736, 103.8693038 1.3766548, 103.8692099 1.3766495, 103.8691053 1.3766522, 103.8686984 1.3765085)</data>
+    </edge>
+    <edge source="5841391977" target="5841392086" id="0">
+      <data key="d8">617971420</data>
+      <data key="d9">tertiary</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">15.023508678121326</data>
+    </edge>
+    <edge source="5841391977" target="8229681092" id="0">
+      <data key="d8">617971421</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">12.25213225959401</data>
+    </edge>
+    <edge source="5841391977" target="231867514" id="0">
+      <data key="d8">631843478</data>
+      <data key="d9">primary</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">7.686384690823794</data>
+    </edge>
+    <edge source="5841391977" target="8229681093" id="0">
+      <data key="d8">632828873</data>
+      <data key="d9">primary</data>
+      <data key="d15">3</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">7.1599353781091315</data>
+    </edge>
+    <edge source="5841391978" target="5980636445" id="0">
+      <data key="d8">541428082</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">6.203308486517624</data>
+    </edge>
+    <edge source="5841391978" target="5841391983" id="0">
+      <data key="d8">617971419</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">53.4425463800386</data>
+    </edge>
+    <edge source="5841391978" target="5235561719" id="0">
+      <data key="d8">634046004</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">5.957853663299398</data>
+    </edge>
+    <edge source="5841391982" target="8229681088" id="0">
+      <data key="d8">541428075</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">7.657803324609114</data>
+    </edge>
+    <edge source="5841391982" target="5841391983" id="0">
+      <data key="d8">632833458</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">34.87579002542768</data>
+    </edge>
+    <edge source="5841391982" target="5235561688" id="0">
+      <data key="d8">632834753</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">5.950340770882254</data>
+    </edge>
+    <edge source="5841391982" target="8229681092" id="0">
+      <data key="d8">[632831314, 617971421]</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">62.69595384688532</data>
+      <data key="d16">LINESTRING (103.8717519 1.3779532, 103.871761 1.3780705, 103.8717891 1.3785158)</data>
+    </edge>
+    <edge source="5841391983" target="5841391978" id="0">
+      <data key="d8">617971419</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">53.4425463800386</data>
+    </edge>
+    <edge source="5841391983" target="247653127" id="0">
+      <data key="d8">632235642</data>
+      <data key="d9">residential</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">6.151332099863498</data>
+    </edge>
+    <edge source="5841391983" target="5841391982" id="0">
+      <data key="d8">632833458</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">34.87579002542768</data>
+    </edge>
+    <edge source="5841392086" target="231864848" id="0">
+      <data key="d8">617971409</data>
+      <data key="d9">primary</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">7.201035538946604</data>
+    </edge>
+    <edge source="5841392086" target="5841391977" id="0">
+      <data key="d8">617971420</data>
+      <data key="d9">tertiary</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">15.023508678121326</data>
+    </edge>
+    <edge source="5841392086" target="8229681094" id="0">
+      <data key="d8">651037048</data>
+      <data key="d9">primary</data>
+      <data key="d15">3</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">6.800794055478889</data>
+    </edge>
+    <edge source="5980636445" target="5235561718" id="0">
+      <data key="d8">541428082</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">18.38205288170139</data>
+    </edge>
+    <edge source="5980636445" target="5841391978" id="0">
+      <data key="d8">541428082</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">6.203308486517624</data>
+    </edge>
+    <edge source="5980636445" target="8229681088" id="0">
+      <data key="d8">885139059</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">87.96853942747434</data>
+    </edge>
+    <edge source="6062687316" target="6779791772" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">13.215154448753646</data>
+    </edge>
+    <edge source="6062687316" target="6779791755" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">95.79967181417692</data>
+      <data key="d16">LINESTRING (103.8711655 1.379252, 103.8712138 1.3792542, 103.8713062 1.379257, 103.8715084 1.3792404, 103.8716054 1.3792581, 103.8718466 1.3793475, 103.8719928 1.3794179)</data>
+    </edge>
+    <edge source="6062687316" target="6779791729" id="0">
+      <data key="d8">722773503</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">113.45243865388917</data>
+      <data key="d16">LINESTRING (103.8711655 1.379252, 103.8711931 1.3791845, 103.8712042 1.3791747, 103.871615 1.379098, 103.8716213 1.3790922, 103.8716232 1.3790831, 103.8716178 1.3790737, 103.8716062 1.3790709, 103.8712416 1.3790805, 103.8711322 1.3790867)</data>
+    </edge>
+    <edge source="6062687319" target="6779791772" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">43.311151785699764</data>
+      <data key="d16">LINESTRING (103.8706633 1.3792226, 103.8707609 1.3792001, 103.8708327 1.3792022, 103.8710479 1.3792346)</data>
+    </edge>
+    <edge source="6062687319" target="6779791743" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">38.01220473252444</data>
+      <data key="d16">LINESTRING (103.8706633 1.3792226, 103.8705935 1.3792543, 103.8705458 1.3792842, 103.8705047 1.3793305, 103.8704216 1.3794518)</data>
+    </edge>
+    <edge source="6062687319" target="6779791746" id="0">
+      <data key="d8">884967510</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">45.2937632641693</data>
+      <data key="d16">LINESTRING (103.8706633 1.3792226, 103.8706762 1.3792663, 103.8706852 1.3793229, 103.8706902 1.3793646, 103.8706998 1.3793992, 103.8707477 1.3794441, 103.8707843 1.3794691, 103.8707977 1.379496, 103.8708034 1.3795355, 103.8707998 1.379582)</data>
+    </edge>
+    <edge source="6062687324" target="8230085390" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.660164189258868</data>
+    </edge>
+    <edge source="6062687324" target="8230085391" id="0">
+      <data key="d8">884968505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.689569640294948</data>
+    </edge>
+    <edge source="6062687324" target="4732809656" id="0">
+      <data key="d8">[645291697, 789150786, 789150787]</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Road</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">96.88441789423206</data>
+      <data key="d16">LINESTRING (103.8698387 1.3796432, 103.8698439 1.3795513, 103.8698547 1.3792545, 103.8698779 1.3787728)</data>
+    </edge>
+    <edge source="6062687324" target="3577968419" id="0">
+      <data key="d8">645291697</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Road</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">35.84617327836286</data>
+      <data key="d16">LINESTRING (103.8698387 1.3796432, 103.8698358 1.3797039, 103.8698255 1.3799653)</data>
+    </edge>
+    <edge source="6779791714" target="6779791715" id="0">
+      <data key="d8">722773503</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">9.51327378042181</data>
+    </edge>
+    <edge source="6779791714" target="8230085392" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">140.7501971590653</data>
+      <data key="d16">LINESTRING (103.8712169 1.3788721, 103.8710884 1.3788668, 103.8709427 1.3788248, 103.8706224 1.3787998, 103.8699581 1.3787785)</data>
+    </edge>
+    <edge source="6779791714" target="3902812155" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">39.730757779183385</data>
+      <data key="d16">LINESTRING (103.8712169 1.3788721, 103.8715085 1.3788445, 103.8715729 1.3788482)</data>
+    </edge>
+    <edge source="6779791715" target="6779791714" id="0">
+      <data key="d8">722773503</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">9.51327378042181</data>
+    </edge>
+    <edge source="6779791715" target="6779791729" id="0">
+      <data key="d8">722773503</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">115.93061848090656</data>
+      <data key="d16">LINESTRING (103.8712103 1.3789574, 103.8710852 1.3789832, 103.8709121 1.3789741, 103.8706688 1.378965, 103.8706626 1.3789774, 103.8706711 1.3789868, 103.8711322 1.3790867)</data>
+    </edge>
+    <edge source="6779791715" target="6779791729" id="1">
+      <data key="d8">722773504</data>
+      <data key="d9">steps</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">19.24320406310478</data>
+      <data key="d16">LINESTRING (103.8712103 1.3789574, 103.871201 1.3790104, 103.8711431 1.3790294, 103.8711322 1.3790867)</data>
+    </edge>
+    <edge source="6779791729" target="6062687316" id="0">
+      <data key="d8">722773503</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">113.45243865388917</data>
+      <data key="d16">LINESTRING (103.8711322 1.3790867, 103.8712416 1.3790805, 103.8716062 1.3790709, 103.8716178 1.3790737, 103.8716232 1.3790831, 103.8716213 1.3790922, 103.871615 1.379098, 103.8712042 1.3791747, 103.8711931 1.3791845, 103.8711655 1.379252)</data>
+    </edge>
+    <edge source="6779791729" target="6779791715" id="0">
+      <data key="d8">722773503</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">115.93061848090656</data>
+      <data key="d16">LINESTRING (103.8711322 1.3790867, 103.8706711 1.3789868, 103.8706626 1.3789774, 103.8706688 1.378965, 103.8709121 1.3789741, 103.8710852 1.3789832, 103.8712103 1.3789574)</data>
+    </edge>
+    <edge source="6779791729" target="6779791715" id="1">
+      <data key="d8">722773504</data>
+      <data key="d9">steps</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">19.24320406310478</data>
+      <data key="d16">LINESTRING (103.8711322 1.3790867, 103.8711431 1.3790294, 103.871201 1.3790104, 103.8712103 1.3789574)</data>
+    </edge>
+    <edge source="6779791729" target="6779791772" id="0">
+      <data key="d8">722773504</data>
+      <data key="d9">steps</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">20.775595322356235</data>
+      <data key="d16">LINESTRING (103.8711322 1.3790867, 103.8711208 1.3791369, 103.8710711 1.3791557, 103.8710479 1.3792346)</data>
+    </edge>
+    <edge source="6779791743" target="6062687319" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">38.01220473252443</data>
+      <data key="d16">LINESTRING (103.8704216 1.3794518, 103.8705047 1.3793305, 103.8705458 1.3792842, 103.8705935 1.3792543, 103.8706633 1.3792226)</data>
+    </edge>
+    <edge source="6779791743" target="8230085390" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">63.41461767228262</data>
+      <data key="d16">LINESTRING (103.8704216 1.3794518, 103.8703778 1.3795086, 103.8703086 1.37957, 103.8702223 1.3796151, 103.870129 1.3796376, 103.8700038 1.3796474, 103.8699166 1.3796441)</data>
+    </edge>
+    <edge source="6779791743" target="6779791746" id="0">
+      <data key="d8">722773505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">45.616799944347036</data>
+      <data key="d16">LINESTRING (103.8704216 1.3794518, 103.8704799 1.3795036, 103.8705365 1.3795294, 103.8706697 1.3795712, 103.8707998 1.379582)</data>
+    </edge>
+    <edge source="6779791746" target="6779791755" id="0">
+      <data key="d8">722773505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">144.67245378740023</data>
+      <data key="d16">LINESTRING (103.8707998 1.379582, 103.8708859 1.3795817, 103.8709622 1.3795731, 103.8711345 1.3795079, 103.8712001 1.3794994, 103.8712722 1.3795087, 103.8715636 1.3796097, 103.8716644 1.3796217, 103.8717455 1.3796193, 103.8718338 1.3795821, 103.8719928 1.3794179)</data>
+    </edge>
+    <edge source="6779791746" target="6779791743" id="0">
+      <data key="d8">722773505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">45.616799944347036</data>
+      <data key="d16">LINESTRING (103.8707998 1.379582, 103.8706697 1.3795712, 103.8705365 1.3795294, 103.8704799 1.3795036, 103.8704216 1.3794518)</data>
+    </edge>
+    <edge source="6779791746" target="6062687319" id="0">
+      <data key="d8">884967510</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">45.29376326416931</data>
+      <data key="d16">LINESTRING (103.8707998 1.379582, 103.8708034 1.3795355, 103.8707977 1.379496, 103.8707843 1.3794691, 103.8707477 1.3794441, 103.8706998 1.3793992, 103.8706902 1.3793646, 103.8706852 1.3793229, 103.8706762 1.3792663, 103.8706633 1.3792226)</data>
+    </edge>
+    <edge source="6779791755" target="6062687316" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">95.7996718141769</data>
+      <data key="d16">LINESTRING (103.8719928 1.3794179, 103.8718466 1.3793475, 103.8716054 1.3792581, 103.8715084 1.3792404, 103.8713062 1.379257, 103.8712138 1.3792542, 103.8711655 1.379252)</data>
+    </edge>
+    <edge source="6779791755" target="6779791746" id="0">
+      <data key="d8">722773505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">144.67245378740026</data>
+      <data key="d16">LINESTRING (103.8719928 1.3794179, 103.8718338 1.3795821, 103.8717455 1.3796193, 103.8716644 1.3796217, 103.8715636 1.3796097, 103.8712722 1.3795087, 103.8712001 1.3794994, 103.8711345 1.3795079, 103.8709622 1.3795731, 103.8708859 1.3795817, 103.8707998 1.379582)</data>
+    </edge>
+    <edge source="6779791772" target="6062687316" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">13.215154448753646</data>
+    </edge>
+    <edge source="6779791772" target="6062687319" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">43.311151785699764</data>
+      <data key="d16">LINESTRING (103.8710479 1.3792346, 103.8708327 1.3792022, 103.8707609 1.3792001, 103.8706633 1.3792226)</data>
+    </edge>
+    <edge source="6779791772" target="6779791729" id="0">
+      <data key="d8">722773504</data>
+      <data key="d9">steps</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">20.775595322356235</data>
+      <data key="d16">LINESTRING (103.8710479 1.3792346, 103.8710711 1.3791557, 103.8711208 1.3791369, 103.8711322 1.3790867)</data>
+    </edge>
+    <edge source="6779791778" target="6779792712" id="0">
+      <data key="d8">722773506</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">205.52017891408917</data>
+      <data key="d16">LINESTRING (103.8694403 1.3794691, 103.8693937 1.3795007, 103.8693168 1.3795287, 103.8692293 1.3795394, 103.8691238 1.3795217, 103.868894 1.3794068, 103.8688317 1.3793801, 103.868763 1.3793667, 103.8686916 1.3793642, 103.8686239 1.3793817, 103.868526 1.3794353, 103.8684534 1.3794534, 103.8683811 1.3794456, 103.8683004 1.3794308, 103.8681092 1.3793504, 103.8680877 1.3793321, 103.8681212 1.3792742, 103.8681529 1.3792284, 103.8682324 1.3791582, 103.8683166 1.3791207, 103.8683983 1.3791192)</data>
+    </edge>
+    <edge source="6779791778" target="6779792712" id="1">
+      <data key="d8">884968504</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">130.0119902257094</data>
+      <data key="d16">LINESTRING (103.8694403 1.3794691, 103.8692795 1.3792971, 103.8691681 1.3792238, 103.8690247 1.379148, 103.8689461 1.3791373, 103.8688451 1.3791517, 103.8686921 1.3791798, 103.868599 1.3791675, 103.8684991 1.3791318, 103.8683983 1.3791192)</data>
+    </edge>
+    <edge source="6779791778" target="8230085391" id="0">
+      <data key="d8">884968505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">41.27299264305172</data>
+      <data key="d16">LINESTRING (103.8694403 1.3794691, 103.8695325 1.3795484, 103.8696249 1.3796061, 103.8696867 1.3796295, 103.8697606 1.3796399)</data>
+    </edge>
+    <edge source="6779792712" target="6779791778" id="0">
+      <data key="d8">722773506</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">205.52017891408917</data>
+      <data key="d16">LINESTRING (103.8683983 1.3791192, 103.8683166 1.3791207, 103.8682324 1.3791582, 103.8681529 1.3792284, 103.8681212 1.3792742, 103.8680877 1.3793321, 103.8681092 1.3793504, 103.8683004 1.3794308, 103.8683811 1.3794456, 103.8684534 1.3794534, 103.868526 1.3794353, 103.8686239 1.3793817, 103.8686916 1.3793642, 103.868763 1.3793667, 103.8688317 1.3793801, 103.868894 1.3794068, 103.8691238 1.3795217, 103.8692293 1.3795394, 103.8693168 1.3795287, 103.8693937 1.3795007, 103.8694403 1.3794691)</data>
+    </edge>
+    <edge source="6779792712" target="6779791778" id="1">
+      <data key="d8">884968504</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">130.0119902257094</data>
+      <data key="d16">LINESTRING (103.8683983 1.3791192, 103.8684991 1.3791318, 103.868599 1.3791675, 103.8686921 1.3791798, 103.8688451 1.3791517, 103.8689461 1.3791373, 103.8690247 1.379148, 103.8691681 1.3792238, 103.8692795 1.3792971, 103.8694403 1.3794691)</data>
+    </edge>
+    <edge source="6779792712" target="6779792715" id="0">
+      <data key="d8">[722773507, 885007909]</data>
+      <data key="d9">['steps', 'footway']</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">55.69832530028441</data>
+      <data key="d16">LINESTRING (103.8683983 1.3791192, 103.8683367 1.3790098, 103.8683849 1.3789572, 103.8684325 1.378971, 103.8684856 1.3789005, 103.8684439 1.3788309, 103.8684784 1.3787531)</data>
+    </edge>
+    <edge source="6779792715" target="2391522163" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">147.0054628977959</data>
+      <data key="d16">LINESTRING (103.8684784 1.3787531, 103.8685923 1.3787529, 103.868851 1.3787189, 103.8697972 1.3787705)</data>
+    </edge>
+    <edge source="6779792715" target="6779792712" id="0">
+      <data key="d8">[722773507, 885007909]</data>
+      <data key="d9">['steps', 'footway']</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">55.69832530028441</data>
+      <data key="d16">LINESTRING (103.8684784 1.3787531, 103.8684439 1.3788309, 103.8684856 1.3789005, 103.8684325 1.378971, 103.8683849 1.3789572, 103.8683367 1.3790098, 103.8683983 1.3791192)</data>
+    </edge>
+    <edge source="8164462509" target="13475787865" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">3.1348727153063978</data>
+    </edge>
+    <edge source="8164462509" target="8229681091" id="0">
+      <data key="d8">884967509</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.76059187490623</data>
+    </edge>
+    <edge source="8164462509" target="8229681110" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">14.985470139734815</data>
+    </edge>
+    <edge source="8167853309" target="8229681093" id="0">
+      <data key="d8">884967508</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">12.483618644961672</data>
+    </edge>
+    <edge source="8167853309" target="8229681092" id="0">
+      <data key="d8">884967509</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.304769549173182</data>
+    </edge>
+    <edge source="8167853309" target="8229681088" id="0">
+      <data key="d8">885139059</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">63.484687589716806</data>
+      <data key="d16">LINESTRING (103.8718638 1.3785147, 103.8718615 1.3784855, 103.8718525 1.378446, 103.8718204 1.3779459)</data>
+    </edge>
+    <edge source="8212362344" target="13475787865" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.837562621126002</data>
+    </edge>
+    <edge source="8212362344" target="8229681110" id="0">
+      <data key="d8">1469388778</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">20.505919792996497</data>
+    </edge>
+    <edge source="8212415500" target="8654108605" id="0">
+      <data key="d8">876420688</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">217.93795100568303</data>
+    </edge>
+    <edge source="8212415500" target="8229681111" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">11.403761053667825</data>
+    </edge>
+    <edge source="8212415504" target="8229681111" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">12.17010097988827</data>
+    </edge>
+    <edge source="8212415504" target="13475787897" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">101.7916542169371</data>
+      <data key="d16">LINESTRING (103.8716108 1.3777409, 103.8715415 1.37772, 103.8706993 1.3776767)</data>
+    </edge>
+    <edge source="8212415504" target="8229681110" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">71.81361624014608</data>
+      <data key="d16">LINESTRING (103.8716108 1.3777409, 103.8716358 1.3777976, 103.8716365 1.3781451, 103.8716514 1.378381)</data>
+    </edge>
+    <edge source="8212415505" target="13475787809" id="0">
+      <data key="d8">541428089</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">5.372976898879258</data>
+    </edge>
+    <edge source="8212415505" target="256409459" id="0">
+      <data key="d8">541428089</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.744004601647356</data>
+    </edge>
+    <edge source="8212415505" target="8230039241" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">106.0899633244799</data>
+    </edge>
+    <edge source="8229681088" target="5235561689" id="0">
+      <data key="d8">541428075</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">14.696816026885543</data>
+    </edge>
+    <edge source="8229681088" target="5841391982" id="0">
+      <data key="d8">541428075</data>
+      <data key="d9">service</data>
+      <data key="d15">2</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">7.657803324609114</data>
+    </edge>
+    <edge source="8229681088" target="5980636445" id="0">
+      <data key="d8">885139059</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">87.96853942747434</data>
+    </edge>
+    <edge source="8229681088" target="8167853309" id="0">
+      <data key="d8">885139059</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">63.484687589716806</data>
+      <data key="d16">LINESTRING (103.8718204 1.3779459, 103.8718525 1.378446, 103.8718615 1.3784855, 103.8718638 1.3785147)</data>
+    </edge>
+    <edge source="8229681089" target="8229681090" id="0">
+      <data key="d8">386929838</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">15.03628011987602</data>
+    </edge>
+    <edge source="8229681089" target="3902812155" id="0">
+      <data key="d8">386929838</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.929863139201386</data>
+    </edge>
+    <edge source="8229681089" target="231864848" id="0">
+      <data key="d8">634146203</data>
+      <data key="d9">primary</data>
+      <data key="d15">4</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">16.417160184295867</data>
+    </edge>
+    <edge source="8229681089" target="4593209153" id="0">
+      <data key="d8">[631841360, 634146203]</data>
+      <data key="d9">primary</data>
+      <data key="d15">['4', '3']</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">188.84704530968287</data>
+      <data key="d16">LINESTRING (103.8715817 1.3787503, 103.8710449 1.378726, 103.8698845 1.3786759)</data>
+    </edge>
+    <edge source="8229681090" target="231867514" id="0">
+      <data key="d8">75236702</data>
+      <data key="d9">primary</data>
+      <data key="d15">3</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">14.787241174499849</data>
+    </edge>
+    <edge source="8229681090" target="13475787865" id="0">
+      <data key="d8">386929838</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">11.342619142795806</data>
+    </edge>
+    <edge source="8229681090" target="8229681089" id="0">
+      <data key="d8">386929838</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">15.03628011987602</data>
+    </edge>
+    <edge source="8229681091" target="231867514" id="0">
+      <data key="d8">475337484</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">12.11000689598859</data>
+    </edge>
+    <edge source="8229681091" target="8229681092" id="0">
+      <data key="d8">884967509</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">6.827177226930001</data>
+    </edge>
+    <edge source="8229681091" target="8164462509" id="0">
+      <data key="d8">884967509</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.76059187490623</data>
+    </edge>
+    <edge source="8229681091" target="5235561688" id="0">
+      <data key="d8">[632235644, 475337484]</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">62.07734284089696</data>
+      <data key="d16">LINESTRING (103.8717277 1.3785144, 103.8717061 1.3780753, 103.8716985 1.3779569)</data>
+    </edge>
+    <edge source="8229681092" target="5841391977" id="0">
+      <data key="d8">617971421</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">12.25213225959401</data>
+    </edge>
+    <edge source="8229681092" target="8167853309" id="0">
+      <data key="d8">884967509</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.304769549173182</data>
+    </edge>
+    <edge source="8229681092" target="8229681091" id="0">
+      <data key="d8">884967509</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">6.827177226930001</data>
+    </edge>
+    <edge source="8229681092" target="5841391982" id="0">
+      <data key="d8">[632831314, 617971421]</data>
+      <data key="d9">tertiary</data>
+      <data key="d15">1</data>
+      <data key="d10">50</data>
+      <data key="d11">Serangoon North Avenue 6</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">62.69595384688532</data>
+      <data key="d16">LINESTRING (103.8717891 1.3785158, 103.871761 1.3780705, 103.8717519 1.3779532)</data>
+    </edge>
+    <edge source="8229681093" target="5841391977" id="0">
+      <data key="d8">632828873</data>
+      <data key="d9">primary</data>
+      <data key="d15">3</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">7.1599353781091315</data>
+    </edge>
+    <edge source="8229681093" target="8229681094" id="0">
+      <data key="d8">884967508</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">15.25457390480791</data>
+    </edge>
+    <edge source="8229681093" target="8167853309" id="0">
+      <data key="d8">884967508</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">12.483618644961672</data>
+    </edge>
+    <edge source="8229681094" target="5841392086" id="0">
+      <data key="d8">651037048</data>
+      <data key="d9">primary</data>
+      <data key="d15">3</data>
+      <data key="d10">60</data>
+      <data key="d11">Ang Mo Kio Avenue 5</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">6.800794055478889</data>
+    </edge>
+    <edge source="8229681094" target="8229681104" id="0">
+      <data key="d8">884967508</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.469885867768596</data>
+    </edge>
+    <edge source="8229681094" target="8229681093" id="0">
+      <data key="d8">884967508</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">15.25457390480791</data>
+    </edge>
+    <edge source="8229681104" target="3902812155" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">31.011756998488792</data>
+    </edge>
+    <edge source="8229681104" target="8229681094" id="0">
+      <data key="d8">884967508</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.469885867768596</data>
+    </edge>
+    <edge source="8229681110" target="8164462509" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">14.985470139734815</data>
+    </edge>
+    <edge source="8229681110" target="8212362344" id="0">
+      <data key="d8">1469388778</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">20.505919792996497</data>
+    </edge>
+    <edge source="8229681110" target="8212415504" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">71.81361624014608</data>
+      <data key="d16">LINESTRING (103.8716514 1.378381, 103.8716365 1.3781451, 103.8716358 1.3777976, 103.8716108 1.3777409)</data>
+    </edge>
+    <edge source="8229681111" target="247653127" id="0">
+      <data key="d8">632235640</data>
+      <data key="d9">residential</data>
+      <data key="d15">3</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">4.8867500978496805</data>
+    </edge>
+    <edge source="8229681111" target="8212415500" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">11.403761053667825</data>
+    </edge>
+    <edge source="8229681111" target="8212415504" id="0">
+      <data key="d8">885139058</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">12.17010097988827</data>
+    </edge>
+    <edge source="8229681111" target="13475787893" id="0">
+      <data key="d8">[632235640, 635671590, 632235639]</data>
+      <data key="d9">residential</data>
+      <data key="d15">['2', '3']</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">[False, True]</data>
+      <data key="d14">104.43917110557533</data>
+      <data key="d16">LINESTRING (103.8716403 1.3776355, 103.8711559 1.3776104, 103.870894 1.3775968, 103.870702 1.3775878)</data>
+    </edge>
+    <edge source="8230039241" target="5235562827" id="0">
+      <data key="d8">646795731</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">9.050024107669586</data>
+    </edge>
+    <edge source="8230039241" target="8212415505" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">106.0899633244799</data>
+    </edge>
+    <edge source="8230039241" target="13475787891" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">36.18675024595008</data>
+    </edge>
+    <edge source="8230039241" target="5235561720" id="0">
+      <data key="d8">646795731</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">8.70765814124174</data>
+      <data key="d16">LINESTRING (103.8693044 1.377605, 103.8693034 1.3776295, 103.8693003 1.3776832)</data>
+    </edge>
+    <edge source="8230039242" target="5268884586" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">12.054701617317527</data>
+    </edge>
+    <edge source="8230039242" target="4593474541" id="0">
+      <data key="d8">464207308</data>
+      <data key="d9">service</data>
+      <data key="d15">1</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.828333661986003</data>
+    </edge>
+    <edge source="8230039242" target="8654108605" id="0">
+      <data key="d8">876420688</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.561757105880009</data>
+    </edge>
+    <edge source="8230074661" target="8230085390" id="0">
+      <data key="d8">885010478</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">31.84195738820138</data>
+    </edge>
+    <edge source="8230074661" target="8230085388" id="0">
+      <data key="d8">885010478</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">4.162037621027981</data>
+    </edge>
+    <edge source="8230085388" target="3577968419" id="0">
+      <data key="d8">751768364</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Seletar Green View</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">6.748692539158135</data>
+    </edge>
+    <edge source="8230085388" target="8230074661" id="0">
+      <data key="d8">885010478</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">4.162037621027981</data>
+    </edge>
+    <edge source="8230085390" target="6062687324" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.660164189258868</data>
+    </edge>
+    <edge source="8230085390" target="8230085392" id="0">
+      <data key="d8">885010478</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">96.36095718863396</data>
+    </edge>
+    <edge source="8230085390" target="8230074661" id="0">
+      <data key="d8">885010478</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">31.84195738820138</data>
+    </edge>
+    <edge source="8230085390" target="6779791743" id="0">
+      <data key="d8">644721635</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">63.414617672282624</data>
+      <data key="d16">LINESTRING (103.8699166 1.3796441, 103.8700038 1.3796474, 103.870129 1.3796376, 103.8702223 1.3796151, 103.8703086 1.37957, 103.8703778 1.3795086, 103.8704216 1.3794518)</data>
+    </edge>
+    <edge source="8230085391" target="6062687324" id="0">
+      <data key="d8">884968505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.689569640294948</data>
+    </edge>
+    <edge source="8230085391" target="14077188617" id="0">
+      <data key="d8">885010479</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">35.952799622878096</data>
+    </edge>
+    <edge source="8230085391" target="2391522163" id="0">
+      <data key="d8">885010479</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">96.7585822407639</data>
+    </edge>
+    <edge source="8230085391" target="6779791778" id="0">
+      <data key="d8">884968505</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">41.27299264305172</data>
+      <data key="d16">LINESTRING (103.8697606 1.3796399, 103.8696867 1.3796295, 103.8696249 1.3796061, 103.8695325 1.3795484, 103.8694403 1.3794691)</data>
+    </edge>
+    <edge source="8230085392" target="4732809656" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">8.937765117690805</data>
+    </edge>
+    <edge source="8230085392" target="8230085390" id="0">
+      <data key="d8">885010478</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">96.36095718863396</data>
+    </edge>
+    <edge source="8230085392" target="6779791714" id="0">
+      <data key="d8">194785068</data>
+      <data key="d17">yes</data>
+      <data key="d9">cycleway</data>
+      <data key="d11">Ang Mo Kio Ave 5 Park Connector</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">140.7501971590653</data>
+      <data key="d16">LINESTRING (103.8699581 1.3787785, 103.8706224 1.3787998, 103.8709427 1.3788248, 103.8710884 1.3788668, 103.8712169 1.3788721)</data>
+    </edge>
+    <edge source="8654108596" target="8654108605" id="0">
+      <data key="d8">933706633</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">269.9074690137734</data>
+      <data key="d16">LINESTRING (103.8714657 1.3767983, 103.8714503 1.3767795, 103.8714362 1.3767681, 103.8714107 1.376758, 103.8706188 1.3767513, 103.8699026 1.3767567, 103.8697538 1.3767647, 103.8697189 1.3767862, 103.8697068 1.3768358, 103.8696784 1.3774439)</data>
+    </edge>
+    <edge source="8654108605" target="8212415500" id="0">
+      <data key="d8">876420688</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">217.93795100568303</data>
+    </edge>
+    <edge source="8654108605" target="8230039242" id="0">
+      <data key="d8">876420688</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.561757105880009</data>
+    </edge>
+    <edge source="8654108605" target="8654108606" id="0">
+      <data key="d8">933706633</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">10.642541685543343</data>
+    </edge>
+    <edge source="8654108605" target="8654108596" id="0">
+      <data key="d8">933706633</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">269.9074690137734</data>
+      <data key="d16">LINESTRING (103.8696784 1.3774439, 103.8697068 1.3768358, 103.8697189 1.3767862, 103.8697538 1.3767647, 103.8699026 1.3767567, 103.8706188 1.3767513, 103.8714107 1.376758, 103.8714362 1.3767681, 103.8714503 1.3767795, 103.8714657 1.3767983)</data>
+    </edge>
+    <edge source="8654108606" target="13475787896" id="0">
+      <data key="d8">635671590</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">4.4266461562370845</data>
+    </edge>
+    <edge source="8654108606" target="13475787893" id="0">
+      <data key="d8">635671590</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">114.4238537931146</data>
+    </edge>
+    <edge source="8654108606" target="8654108605" id="0">
+      <data key="d8">933706633</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">10.642541685543343</data>
+    </edge>
+    <edge source="13475759600" target="13475787809" id="0">
+      <data key="d8">541428089</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">24.540605042665366</data>
+    </edge>
+    <edge source="13475759600" target="5235561720" id="0">
+      <data key="d8">541428084</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d13">True</data>
+      <data key="d14">118.09108536736991</data>
+      <data key="d16">LINESTRING (103.8683434 1.3778229, 103.8683989 1.3777571, 103.8684042 1.3776982, 103.8684284 1.3776703, 103.8684729 1.3776438, 103.8693003 1.3776832)</data>
+    </edge>
+    <edge source="13475759600" target="5235562829" id="0">
+      <data key="d8">[541428088, 646795730, 541428087]</data>
+      <data key="d9">service</data>
+      <data key="d18">driveway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">48.4552160722541</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.8683434 1.3778229, 103.8683335 1.3780633, 103.8683277 1.3782035, 103.8683255 1.3782583)</data>
+    </edge>
+    <edge source="13475759600" target="13475787801" id="0">
+      <data key="d8">1469388775</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">42.101202813724775</data>
+      <data key="d16">LINESTRING (103.8683434 1.3778229, 103.8683031 1.3777756, 103.868288 1.3776852, 103.868269 1.3776557, 103.8682389 1.3776314, 103.8681491 1.3776282, 103.8680913 1.3776079)</data>
+    </edge>
+    <edge source="13475787801" target="5235562829" id="0">
+      <data key="d8">541428085</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">parking_aisle</data>
+      <data key="d13">False</data>
+      <data key="d14">241.04437333513744</data>
+      <data key="d16">LINESTRING (103.8680913 1.3776079, 103.8674937 1.3775892, 103.8674519 1.3776057, 103.8674261 1.3776269, 103.867411 1.3776619, 103.8673863 1.3781182, 103.8674017 1.378169, 103.8674278 1.3781994, 103.8674795 1.3782235, 103.8683255 1.3782583)</data>
+    </edge>
+    <edge source="13475787801" target="13475787809" id="0">
+      <data key="d8">1469388774</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">28.99589224504595</data>
+      <data key="d16">LINESTRING (103.8680913 1.3776079, 103.8681539 1.3775924, 103.86835 1.3776023)</data>
+    </edge>
+    <edge source="13475787801" target="13475759600" id="0">
+      <data key="d8">1469388775</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">42.101202813724775</data>
+      <data key="d16">LINESTRING (103.8680913 1.3776079, 103.8681491 1.3776282, 103.8682389 1.3776314, 103.868269 1.3776557, 103.868288 1.3776852, 103.8683031 1.3777756, 103.8683434 1.3778229)</data>
+    </edge>
+    <edge source="13475787809" target="13475759600" id="0">
+      <data key="d8">541428089</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">24.540605042665366</data>
+    </edge>
+    <edge source="13475787809" target="8212415505" id="0">
+      <data key="d8">541428089</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">5.372976898879258</data>
+    </edge>
+    <edge source="13475787809" target="13475787801" id="0">
+      <data key="d8">1469388774</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">28.99589224504595</data>
+      <data key="d16">LINESTRING (103.86835 1.3776023, 103.8681539 1.3775924, 103.8680913 1.3776079)</data>
+    </edge>
+    <edge source="13475787865" target="8229681090" id="0">
+      <data key="d8">386929838</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">11.342619142795806</data>
+    </edge>
+    <edge source="13475787865" target="8164462509" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">3.1348727153063978</data>
+    </edge>
+    <edge source="13475787865" target="8212362344" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.837562621126002</data>
+    </edge>
+    <edge source="13475787882" target="13475787883" id="0">
+      <data key="d8">[1469388788, 1469388780, 1469388789]</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">['driveway', 'parking_aisle']</data>
+      <data key="d13">False</data>
+      <data key="d14">97.23974266052397</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.870687 1.3780815, 103.8712964 1.3781067, 103.8714647 1.3781137, 103.871561 1.3781177)</data>
+    </edge>
+    <edge source="13475787882" target="13475787902" id="0">
+      <data key="d8">[1469388785, 1469388786, 1469388787]</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">37.924030192484565</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.870687 1.3780815, 103.870691 1.3779495, 103.8706961 1.3777828, 103.8706974 1.3777406)</data>
+    </edge>
+    <edge source="13475787882" target="13475787891" id="0">
+      <data key="d8">[1469388781, 1469388782, 1469388783, 1469388784, 1469388790]</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">['driveway', 'parking_aisle']</data>
+      <data key="d13">True</data>
+      <data key="d14">166.95070968727964</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.870687 1.3780815, 103.8706467 1.3781332, 103.8705482 1.3781293, 103.8701603 1.3781137, 103.8700775 1.3781104, 103.8700541 1.3780996, 103.8700148 1.3780475, 103.8699862 1.3780354, 103.8696464 1.3780181, 103.8696485 1.377956, 103.8696229 1.3779101, 103.8696157 1.3778741, 103.869625 1.3777029, 103.8696295 1.3776217)</data>
+    </edge>
+    <edge source="13475787883" target="13475787882" id="0">
+      <data key="d8">[1469388780, 1469388788, 1469388789]</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">['driveway', 'parking_aisle']</data>
+      <data key="d13">True</data>
+      <data key="d14">97.23974266052397</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.871561 1.3781177, 103.8714647 1.3781137, 103.8712964 1.3781067, 103.870687 1.3780815)</data>
+    </edge>
+    <edge source="13475787883" target="13475787902" id="0">
+      <data key="d8">1469388791</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">131.42019170734423</data>
+      <data key="d16">LINESTRING (103.871561 1.3781177, 103.8715698 1.3778519, 103.87156 1.3778159, 103.8715311 1.3777844, 103.8715003 1.3777739, 103.8706974 1.3777406)</data>
+    </edge>
+    <edge source="13475787883" target="13475787909" id="0">
+      <data key="d8">1469388792</data>
+      <data key="d9">service</data>
+      <data key="d18">driveway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">86.21525275633174</data>
+      <data key="d16">LINESTRING (103.871561 1.3781177, 103.8715577 1.378223, 103.8715734 1.3782882, 103.871569 1.3783508, 103.8715464 1.3784055, 103.8715082 1.3784307, 103.871476 1.3784386, 103.8710742 1.3784203)</data>
+    </edge>
+    <edge source="13475787891" target="8230039241" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">36.18675024595008</data>
+    </edge>
+    <edge source="13475787891" target="13475787897" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">119.07926652003127</data>
+    </edge>
+    <edge source="13475787891" target="13475787896" id="0">
+      <data key="d8">1469388781</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">9.298255169703515</data>
+    </edge>
+    <edge source="13475787891" target="13475787882" id="0">
+      <data key="d8">[1469388781, 1469388782, 1469388783, 1469388784, 1469388790]</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">['driveway', 'parking_aisle']</data>
+      <data key="d13">False</data>
+      <data key="d14">166.95070968727967</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.8696295 1.3776217, 103.869625 1.3777029, 103.8696157 1.3778741, 103.8696229 1.3779101, 103.8696485 1.377956, 103.8696464 1.3780181, 103.8699862 1.3780354, 103.8700148 1.3780475, 103.8700541 1.3780996, 103.8700775 1.3781104, 103.8701603 1.3781137, 103.8705482 1.3781293, 103.8706467 1.3781332, 103.870687 1.3780815)</data>
+    </edge>
+    <edge source="13475787893" target="8654108606" id="0">
+      <data key="d8">635671590</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">114.4238537931146</data>
+    </edge>
+    <edge source="13475787893" target="13475787897" id="0">
+      <data key="d8">1469388785</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">9.8897983816909</data>
+    </edge>
+    <edge source="13475787893" target="8229681111" id="0">
+      <data key="d8">[632235640, 635671590, 632235639]</data>
+      <data key="d9">residential</data>
+      <data key="d15">['2', '3']</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">[False, True]</data>
+      <data key="d14">104.43917110557533</data>
+      <data key="d16">LINESTRING (103.870702 1.3775878, 103.870894 1.3775968, 103.8711559 1.3776104, 103.8716403 1.3776355)</data>
+    </edge>
+    <edge source="13475787896" target="4593474541" id="0">
+      <data key="d8">635671590</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">6.439445960188436</data>
+    </edge>
+    <edge source="13475787896" target="8654108606" id="0">
+      <data key="d8">635671590</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Ang Mo Kio Industrial Park 2A</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">4.4266461562370845</data>
+    </edge>
+    <edge source="13475787896" target="13475787891" id="0">
+      <data key="d8">1469388781</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">9.298255169703515</data>
+    </edge>
+    <edge source="13475787897" target="13475787891" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">False</data>
+      <data key="d14">119.07926652003127</data>
+    </edge>
+    <edge source="13475787897" target="13475787893" id="0">
+      <data key="d8">1469388785</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">9.8897983816909</data>
+    </edge>
+    <edge source="13475787897" target="13475787902" id="0">
+      <data key="d8">1469388785</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">7.10850429773254</data>
+    </edge>
+    <edge source="13475787897" target="8212415504" id="0">
+      <data key="d8">883119340</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">101.7916542169371</data>
+      <data key="d16">LINESTRING (103.8706993 1.3776767, 103.8715415 1.37772, 103.8716108 1.3777409)</data>
+    </edge>
+    <edge source="13475787902" target="13475787897" id="0">
+      <data key="d8">1469388785</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">False</data>
+      <data key="d14">7.10850429773254</data>
+    </edge>
+    <edge source="13475787902" target="13475787882" id="0">
+      <data key="d8">[1469388785, 1469388786, 1469388787]</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">37.92403019248456</data>
+      <data key="d19">building_passage</data>
+      <data key="d16">LINESTRING (103.8706974 1.3777406, 103.8706961 1.3777828, 103.870691 1.3779495, 103.870687 1.3780815)</data>
+    </edge>
+    <edge source="13475787902" target="13475787883" id="0">
+      <data key="d8">1469388791</data>
+      <data key="d9">service</data>
+      <data key="d12">False</data>
+      <data key="d18">driveway</data>
+      <data key="d13">True</data>
+      <data key="d14">131.42019170734423</data>
+      <data key="d16">LINESTRING (103.8706974 1.3777406, 103.8715003 1.3777739, 103.8715311 1.3777844, 103.87156 1.3778159, 103.8715698 1.3778519, 103.871561 1.3781177)</data>
+    </edge>
+    <edge source="13475787909" target="13475787883" id="0">
+      <data key="d8">1469388792</data>
+      <data key="d9">service</data>
+      <data key="d18">driveway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">86.21525275633175</data>
+      <data key="d16">LINESTRING (103.8710742 1.3784203, 103.871476 1.3784386, 103.8715082 1.3784307, 103.8715464 1.3784055, 103.871569 1.3783508, 103.8715734 1.3782882, 103.8715577 1.378223, 103.871561 1.3781177)</data>
+    </edge>
+    <edge source="14077188617" target="8230085391" id="0">
+      <data key="d8">885010479</data>
+      <data key="d9">footway</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">35.952799622878096</data>
+    </edge>
+    <edge source="14077188617" target="3577968419" id="0">
+      <data key="d8">1547735113</data>
+      <data key="d9">residential</data>
+      <data key="d15">2</data>
+      <data key="d10">50</data>
+      <data key="d11">Luxus Hill Green</data>
+      <data key="d12">False</data>
+      <data key="d13">True</data>
+      <data key="d14">8.240797731558473</data>
+    </edge>
+    <data key="d0">2026-11-24 17:19:37</data>
+    <data key="d1">OSMnx 2.0.6</data>
+    <data key="d2">epsg:4326</data>
+    <data key="d3">True</data>
+  </graph>
+</graphml>
